@@ -1,0 +1,27 @@
+PRODUCT: eSSL Boom Barrier BG-100 (6M) Grey
+COMPANY: eSSL Security
+CATEGORY: Automatic Boom Barrier
+OFFICIAL WEBSITE: https://www.esslsecurity.com/boombarrier/bg-100-grey
+PRICE (INR): ₹28,000 - ₹55,000
+
+DESCRIPTION:
+Motorized aluminium boom barrier. 6-meter boom, 6-second operation, loop detector integration, IP54 weatherproof, manual override for power failures.
+
+SPECIFICATIONS:
+- Max Boom Length: 6 meters
+- Arm Material: High-grade aluminium
+- Boom Rest Stand: Included
+- Operation Time: 6 seconds (up/down)
+- Motor: 90W (220V AC)
+- Auto-Close Timer: 1-99 seconds adjustable
+- Motor Cooling: Built-in fan
+- Manual Override: Key-based
+- IP Rating: IP54
+- Temp: -20°C to +50°C
+- Size: ~268 x 348 x 1050 mm
+- Integration: RFID, loop detectors, photocells
+- Control: Button, remote (~25m), access panel
+- Safety: Anti-smash bounce-back
+- Color: Grey
+
+IDEAL FOR: Parking lots, industrial gates, commercial complexes, societies

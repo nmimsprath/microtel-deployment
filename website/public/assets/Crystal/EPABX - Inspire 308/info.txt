@@ -1,0 +1,25 @@
+PRODUCT: Crystal Inspire 308 EPABX System
+COMPANY: Crystal Smart Solutions
+CATEGORY: EPABX (Private Branch Exchange)
+OFFICIAL WEBSITE: https://crystalpbx.com/
+PRICE (INR): ₹6,500 - ₹8,500
+
+DESCRIPTION:
+Compact analog EPABX for small offices and SOHO. 3 trunk lines, 8 extensions, DSP architecture, built-in auto attendant and caller ID.
+
+SPECIFICATIONS:
+- Trunk Lines: 3 (CO Lines)
+- Extensions: 8 (Analog)
+- Architecture: DSP-based
+- Auto Attendant: Built-in welcome message / IVR
+- Caller ID: DTMF & FSK on trunks + extensions
+- Call Features: Transfer, Hold, Pick-Up, Forward, Conference (3-party)
+- Power Failure Transfer: Built-in PFT port
+- Programming: Remote programming support
+- Mounting: Wall-mountable
+- Power: 12V DC, 2A external adaptor
+- Dimensions: ~231 x 162.5 x 55 mm
+- Weight: ~0.65 kg
+- Operating Temp: 0°C to 45°C
+
+IDEAL FOR: Small offices, clinics, pharmacies, SOHO

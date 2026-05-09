@@ -1,0 +1,26 @@
+PRODUCT: Panasonic KX-TES824
+COMPANY: Panasonic Corporation
+CATEGORY: Advanced Hybrid PBX
+OFFICIAL WEBSITE: https://www.panasonic.com/in/
+PRICE (INR): ₹12,500 - ₹25,000
+
+DESCRIPTION:
+Industry-standard analog hybrid PBX. Extremely durable, expandable from 3x8 to 8x24, with DISA, UCD, SMDR, doorphone support, and USB programming.
+
+SPECIFICATIONS:
+- Default: 3 CO Lines, 8 Extensions
+- Max Expansion: 8 CO Lines, 24 Extensions
+- DISA: 3-level auto greeting
+- UCD: Uniform Call Distribution
+- SMDR: Call cost tracking
+- Doorphone: Up to 4 doorphones + openers
+- Voice Messaging: Optional card
+- Day/Night/Lunch Mode: Configurable routing
+- USB Port: PC programming
+- Battery Backup: Built-in interface
+- Compatible Phones: KX-T7730 proprietary phones
+- Power: 110-240V AC
+- Dimensions: ~334 x 390 x 270 mm
+- Weight: ~12 kg
+
+IDEAL FOR: Medium offices, warehouses, hotels, schools

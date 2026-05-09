@@ -1,0 +1,23 @@
+PRODUCT: Hikvision 16-Channel Turbo HD CCTV Kit
+COMPANY: Prama Hikvision India
+CATEGORY: CCTV Surveillance
+OFFICIAL WEBSITE: https://www.hikvisionindia.com/
+PRICE (INR): ₹25,000 - ₹40,000
+
+DESCRIPTION:
+Complete 16-channel surveillance with AcuSense technology, H.265+ compression, and Hik-Connect remote monitoring app.
+
+SPECIFICATIONS:
+- DVR: 16-Channel Turbo HD (DS-7116 series)
+- Resolution: 2MP / 5MP options
+- Cameras: Dome + Bullet mix
+- Compression: H.265+ / H.265 Pro+
+- Night Vision: IR 20-40m
+- Smart: AcuSense, Motion Detection 2.0
+- Output: HDMI + VGA
+- Storage: Up to 10TB HDD
+- Remote: Hik-Connect app (iOS/Android)
+- Cameras: IP67 rated outdoor
+- Power: 12V DC cameras, 220V AC DVR
+
+IDEAL FOR: Offices, retail, factories, residential societies

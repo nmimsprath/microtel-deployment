@@ -1,0 +1,25 @@
+PRODUCT: Hikvision Gate Barrier (DS-TMG Series)
+COMPANY: Prama Hikvision India
+CATEGORY: Boom Barrier / Parking Gate
+OFFICIAL WEBSITE: https://www.hikvisionindia.com/
+PRICE (INR): ₹35,000 - ₹1,40,000
+
+DESCRIPTION:
+Heavy-duty commercial boom barrier. DC brushless motor, frequency conversion, configurable speed, up to 5 million cycles.
+
+SPECIFICATIONS:
+- Motor: DC brushless, frequency conversion
+- Speed: Configurable (fast rise, slow fall)
+- Boom: 3m / 4m / 6m options
+- Durability: 5 million cycles MCBF
+- Build: Cold-rolled steel, anti-UV powder coat
+- IP Rating: IP54
+- Safety: Auto-rebound on obstacle
+- Sensors: IR, induction loop, pressure wave
+- Control: Remote (433MHz), button, software
+- Temp: -30°C to +70°C
+- Power: 220V AC
+- Manual Release: Key-based
+- Integration: LPR, ANPR, parking systems
+
+IDEAL FOR: Parking lots, malls, corporate gates, toll plazas

@@ -1,0 +1,26 @@
+PRODUCT: Panasonic KX-T7730 / KX-DT543 Digital Phone
+COMPANY: Panasonic Corporation
+CATEGORY: Digital Proprietary Phone / Intercom
+OFFICIAL WEBSITE: https://www.panasonic.com/in/
+PRICE (INR): ₹3,500 - ₹12,000
+
+DESCRIPTION:
+Premium digital extension phones for Panasonic PBX systems. LCD display, programmable feature keys, full-duplex speakerphone, headset jack.
+
+SPECIFICATIONS (KX-T7730):
+- Display: 1-line x 16-char LCD
+- Programmable Keys: 12 DSS with dual-color LED
+- Speakerphone: Full-duplex hands-free
+- Headset Jack: 2.5mm built-in
+- Caller ID: Name + number display
+- Features: Forward, Hold, Transfer, Mute, Flash
+- Mounting: Desk or wall
+- Compatible: KX-TES/TEM PBX series
+
+SPECIFICATIONS (KX-DT543):
+- Display: 3-line backlit LCD
+- Keys: 24 DSS programmable
+- Navigator: 4-way navigation key
+- EHS: Electronic Hook Switch compatible
+
+IDEAL FOR: Reception desks, managers, call centers, hotels

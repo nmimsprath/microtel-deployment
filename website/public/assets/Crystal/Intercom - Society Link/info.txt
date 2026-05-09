@@ -1,0 +1,22 @@
+PRODUCT: Crystal Society Link Intercom System
+COMPANY: Crystal Smart Solutions
+CATEGORY: Multi-Apartment Intercom
+OFFICIAL WEBSITE: https://crystalpbx.com/
+PRICE (INR): ₹8,000 - ₹45,000+
+
+DESCRIPTION:
+Multi-apartment intercom backbone for housing societies. Supports 4 to 2000+ lines with simplified loop wiring, flat-to-flat/security communication, and emergency alarm features.
+
+SPECIFICATIONS:
+- Scalability: 4 to 2000+ lines
+- Communication: Flat-to-Security, Flat-to-Flat, Security-to-Flat
+- Caller ID: All extensions
+- Call Features: Transfer, Forward, Conference
+- Security: Panic alarm, Cable cut alarm
+- Door Lock: Electronic lock integration
+- DND: Per extension
+- Wiring: Simplified loop architecture
+- Weather Resistant: Outdoor-rated guard station
+- Mounting: Compact wall-mount units
+
+IDEAL FOR: Housing societies, commercial complexes, gated communities

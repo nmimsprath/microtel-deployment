@@ -1,0 +1,23 @@
+PRODUCT: Panasonic VL-SV71 Video Door Phone
+COMPANY: Panasonic Corporation
+CATEGORY: Video Door Phone (VDP)
+OFFICIAL WEBSITE: https://www.panasonic.com/in/
+PRICE (INR): ₹14,000 - ₹18,000
+
+DESCRIPTION:
+Premium 7-inch VDP with voice changer security, picture recording (50 sessions), night vision, electric lock release, and PBX integration.
+
+SPECIFICATIONS:
+- Display: 7" wide color TFT LCD (800x480)
+- Operation: Hands-free
+- Expandable: Up to 3 monitors + 1 door station
+- Picture Recording: 50 sessions, 8 images each
+- Voice Changer: Security voice disguise
+- Night Vision: Warm white LED (~50cm)
+- Electric Lock: Direct unlock from monitor
+- Intercom: Room-to-room communication
+- PBX Integration: Panasonic PBX compatible
+- Door Station: IPX3 rated (VL-V522L)
+- Power: 220-240V AC
+
+IDEAL FOR: Homes, villas, executive offices, farmhouses

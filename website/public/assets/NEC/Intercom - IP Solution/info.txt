@@ -1,0 +1,22 @@
+PRODUCT: NEC SL2100 IP Intercom Solution
+COMPANY: NEC Corporation
+CATEGORY: IP Intercom / SIP System
+OFFICIAL WEBSITE: https://in.nec.com/
+PRICE (INR): ₹30,000 - ₹75,000+
+
+DESCRIPTION:
+SIP-based intercom system on the SL2100 platform. HD voice, PoE support, video conferencing, multi-site networking for enterprise internal communication.
+
+SPECIFICATIONS:
+- Protocol: Full SIP/IP
+- Power: PoE (Power over Ethernet)
+- VoIP: Built-in, expandable to 128 channels
+- Audio: HD wideband codec
+- Multi-Site: Scalable networking across locations
+- Doorphone: IP door station support
+- UC Client: Web-based unified communications
+- Mobile: InUC smartphone extension
+- Auto Attendant: Multi-level IVR
+- Video: Integrated video conferencing
+
+IDEAL FOR: Corporate offices, multi-site businesses, hospitals, hotels

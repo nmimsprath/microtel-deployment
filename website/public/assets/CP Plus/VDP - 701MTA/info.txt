@@ -1,0 +1,25 @@
+PRODUCT: CP Plus CP-UVK-701MTA Video Door Phone
+COMPANY: CP PLUS (Aditya Infotech Ltd)
+CATEGORY: Video Door Phone (VDP)
+OFFICIAL WEBSITE: https://www.cpplusworld.com/
+PRICE (INR): ₹3,900 - ₹7,000
+
+DESCRIPTION:
+Affordable 7-inch color VDP with built-in memory for 200 snapshots, DWDR technology, IP66 outdoor unit, and support for 2 doors + 3 monitors.
+
+SPECIFICATIONS:
+- Display: 7-inch TFT (1024 x 600)
+- Camera: 1.3 MP
+- Field of View: H:70°, V:40°
+- Memory: Built-in, up to 200 snapshots
+- System: 2 outdoor + 3 indoor monitors
+- DWDR: Yes (Digital Wide Dynamic Range)
+- Night Vision: Auto IR illumination
+- Audio: Two-way, hands-free
+- Door Unlock: Remote electric lock
+- Outdoor Rating: IP66 weatherproof
+- Operating Temp: -30°C to +60°C
+- Power: Standby ≤2W, Working ≤5W
+- Weight: ~0.25 kg
+
+IDEAL FOR: Apartments, builder floors, offices, villas

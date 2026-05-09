@@ -1,0 +1,25 @@
+PRODUCT: Hikvision Ultra Face ID Terminal (DS-K1T Series)
+COMPANY: Prama Hikvision India
+CATEGORY: Face Recognition Attendance
+OFFICIAL WEBSITE: https://www.hikvisionindia.com/
+PRICE (INR): ₹5,000 - ₹25,000
+
+DESCRIPTION:
+Touchless face recognition with deep learning AI. Anti-spoofing, mask detection, <0.2s recognition, up to 100,000 face capacity on high-end models.
+
+SPECIFICATIONS:
+- Authentication: Face, Fingerprint (select), Card, Password
+- Face Capacity: 500 to 100,000+
+- Speed: < 0.2 seconds
+- Accuracy: > 99%
+- Distance: 0.3m to 3m
+- Event Logs: Up to 150,000
+- Display: 2.4" to 8" touchscreen
+- Anti-Spoofing: Live face detection
+- Mask Detection: Yes (newer models)
+- Connectivity: TCP/IP, Wi-Fi, USB, RS-485, Wiegand
+- Software: Hik-ProConnect, HikCentral
+- OS: Linux-based
+- Power: 12V DC
+
+IDEAL FOR: Offices, factories, schools, gated entries

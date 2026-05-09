@@ -1,0 +1,27 @@
+PRODUCT: CP Plus Biometric Attendance Machine (CP-VTA Series)
+COMPANY: CP PLUS (Aditya Infotech Ltd)
+CATEGORY: Time & Attendance
+OFFICIAL WEBSITE: https://www.cpplusworld.com/
+PRICE (INR): ₹2,000 - ₹8,500
+
+DESCRIPTION:
+Fingerprint attendance machines with high-speed matching, multiple authentication modes, and cloud-based management via CPTAMS software.
+
+SPECIFICATIONS:
+- Authentication: Fingerprint + Password + RFID Card
+- Fingerprint Capacity: 1,000 - 3,000
+- Transaction Logs: 100,000+
+- Speed: < 1 second recognition
+- Accuracy: FAR ≤ 0.01%, FRR ≤ 0.0001%
+- Display: 2.4" - 2.8" color TFT LCD
+- Connectivity: TCP/IP, USB, Wi-Fi (select models)
+- Software: CPTAMS
+- Battery Backup: Available on select models
+
+POPULAR MODELS:
+- CP-VTA-T2324-U (Entry-level)
+- CP-VTA-T2128-CR (Compact)
+- CP-VTA-F1043 (Mid-range)
+- CP-VTA-M1143 (Face + Fingerprint)
+
+IDEAL FOR: Offices, retail stores, factories, schools

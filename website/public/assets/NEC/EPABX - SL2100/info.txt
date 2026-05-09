@@ -1,0 +1,23 @@
+PRODUCT: NEC UNIVERGE SL2100
+COMPANY: NEC Corporation
+CATEGORY: EPABX / IP-PBX Hybrid
+OFFICIAL WEBSITE: https://in.nec.com/
+PRICE (INR): ₹20,000 - ₹60,000
+
+DESCRIPTION:
+Enterprise-grade hybrid communication platform. Blends analog, digital, and VoIP with unified communications, video conferencing, and mobile extension support.
+
+SPECIFICATIONS:
+- Scalability: Up to 128 extensions
+- Connectivity: Analog + ISDN (BRI/PRI) + SIP
+- VoIP: Built-in channels (expandable)
+- Default Config: 3 trunks, 8 extensions
+- Voicemail: InMail 4-port (expandable)
+- UC Features: Video conferencing, presence, messaging
+- Mobile Extension: InUC smartphone app
+- Security: InGuard toll fraud protection
+- Auto Attendant: Multi-level IVR
+- Call Recording: Built-in
+- Mounting: Wall or rack
+
+IDEAL FOR: SMB offices (10-128 users), hotels, call centers

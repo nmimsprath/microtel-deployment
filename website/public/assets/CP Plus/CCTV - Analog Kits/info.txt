@@ -1,0 +1,29 @@
+PRODUCT: CP Plus 16-Channel HD CCTV Analog Kit
+COMPANY: CP PLUS (Aditya Infotech Ltd)
+CATEGORY: CCTV Surveillance
+OFFICIAL WEBSITE: https://www.cpplusworld.com/
+PRICE (INR): ₹22,000 - ₹35,000
+
+DESCRIPTION:
+India's #1 CCTV brand. Cost-effective 16-channel HD surveillance kit with Cosmic Series cameras, remote monitoring via iCMOB app, and H.265+ compression.
+
+SPECIFICATIONS:
+- DVR: 16-Channel HDCVI
+- Resolution: 2.4MP Cosmic Series cameras
+- Cameras: Dome + Bullet mix (IP66 weatherproof)
+- Compression: H.265 / H.264+
+- Night Vision: IR up to 20m
+- Smart Features: SMD (Smart Motion Detection)
+- Remote App: iCMOB / gCMOB (Android/iOS)
+- PC Software: KVMS Pro
+- Storage: Up to 8TB HDD
+- Audio: Coaxitron (audio over coax)
+
+KIT INCLUDES:
+- 1x 16-CH HDCVI DVR
+- 16x 2.4MP Cameras
+- 1x 16-CH SMPS Power Supply
+- 3+1 Coaxial cable roll
+- BNC Connectors + DC Pins
+
+IDEAL FOR: Offices, retail chains, apartments, schools
